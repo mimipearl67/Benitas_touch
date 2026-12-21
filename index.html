@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Benita's Touch</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="hero-section">
+        <nav>
+            <div class="logo-container">
+                <a href="./index.html">
+                    <img src="./images/benita's logo.png" alt="Benita's Touch logo" width="100">
+                    <p>Benita's Touch</p>
+                </a>
+            </div>
+
+            <ul class="menu-list">
+                <li><a href="./index.html#categories">Shop</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+
+            <!-- Search, shopping bag and hamburger button are grouped together -->
+            <div class="nav-icons">
+
+
+                <form class="search-box" role="search" action="#">
+                    <label for="search-input" class="search-icon" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </label>
+                    <input type="search" id="search-input" class="search-input" placeholder="Search products..."
+                        aria-label="Search products">
+                </form>
+
+                <!-- Shopping bag with cart-count badge -->
+                <a href="./cart.html" class="cart-link" aria-label="Shopping bag">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+
+                <a id="logoutBtn">Logout</a>
+
+                <button class="menu-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </nav>
+
+
+        <div class="hero-container">
+            <!-- Welcome message (placeholder name; JavaScript will replace "Mimi" later) -->
+            <p class="welcome-message">Welcome, <span class="welcome-name" id="welcomeMessage"></span>
+            </p>
+
+            <div class="hero-write-up">
+                <p>LUXURY HAIR COLLECTION</p>
+                <h2>Your Hair, Your Crown</h2>
+                <p>Discover Your Perfect Look</p>
+                <a href="./index.html#categories">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- category section -->
+    <section class="category-section" id="categories">
+        <h1>Shop By Category</h1>
+
+        <div class="category-container">
+            <div class="category-grid">
+
+                <div class="card">
+                    <img src="./images/wig-inspo.jpg" class="card-img-top" alt="Wigs">
+                    <div class="card-body">
+                        <h5 class="card-title">Wigs</h5>
+                        <p class="card-text">All types of wigs and wig bundles are available.</p>
+                        <a href="./otherhtmlpages/wigs.html" class="btn">View More</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="./images/wig-access.jpg" class="card-img-top" alt="Wig accessories">
+                    <div class="card-body">
+                        <h5 class="card-title">Wig Accessories</h5>
+                        <p class="card-text">All kinds of accessories you need for your wigs.</p>
+                        <a href="./otherhtmlpages/wig-accessories.html" class="btn">View More</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="./images/hair accessories.jpg" class="card-img-top" alt="Hair accessories">
+                    <div class="card-body">
+                        <h5 class="card-title">Hair Accessories</h5>
+                        <p class="card-text">All kinds of accessories you need for your hair.</p>
+                        <a href="./otherhtmlpages/hair-accessories.html" class="btn">View More</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Why shop with us -->
+        <div class="shop_with_us">
+            <h2>Why Shop With Us?</h2>
+
+            <div class="reason_to_shop">
+                <p>Quality </p>
+                <p>Delivery</p>
+                <p>Customer Care</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer_section">
+        <div class="footer_container">
+
+            <div class="footer_logo-container">
+                <a href="./index.html">
+                    <img src="./images/benita's logo.png" alt="Benita's Touch logo" width="150">
+                </a>
+            </div>
+
+            <ul class="footer_menu_list">
+                <li><a href="./index.html#categories">Shop</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+
+            <div class="socials">
+                <a href="https://www.tiktok.com/@benitas_touch/"><i class="fa-brands fa-tiktok"></i></a>
+
+                <a href="https://wa.me/2348093641769"><i class="fa-brands fa-whatsapp"></i></a>
+
+                <a href="https://www.instagram.com/benita's_touch/"><i class="fa-brands fa-instagram"></i></a>
+
+                <a href="mailto:benicute2020@gmail.com"><i class="fa-regular fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <div id="logoutOverlay" class="logout-overlay">
+        <div class="logout-modal">
+            <h3>Confirm Logout</h3>
+            <p>Are you sure you want to log out?</p>
+
+            <div class="logout-buttons">
+                <button id="yesLogout">Yes, Logout</button>
+                <button id="noStay">No, Stay</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="./otherJspages/homepage.js"></script>
+</body>
+
+</html>

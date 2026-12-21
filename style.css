@@ -1,0 +1,1122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+/* nav-bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5));
+
+
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo-container a {
+    display: flex;
+    align-items: center;
+    font-size: 2em;
+    font-family: "poppins", serif;
+    font-weight: 600;
+}
+
+
+.menu-list {
+    display: flex;
+    gap: 40px;
+}
+
+.menu-list a {
+    font-size: 1.5em;
+    font-family: "poppins", serif;
+}
+
+.menu-list a:hover {
+    color: #F01E94;
+}
+
+#logoutBtn {
+    padding: 7px 15px;
+    color: white;
+    font-size: 1em;
+    font-weight: 500;
+    font-family: "poppins", serif;
+    text-decoration: none;
+    border: 2px solid #F01E94;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#logoutBtn:hover {
+    color: black;
+    background-color: #F01E94;
+    border: none;
+}
+
+.fa-bag-shopping {
+    font-size: 2em;
+}
+
+.fa-bag-shopping:hover {
+    color: #F01E94;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.8em;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .fa-bag-shopping {
+        display: none;
+    }
+
+    #logoutBtn {
+        display: none;
+    }
+
+    .logo-container p {
+        display: none;
+    }
+
+    .menu-list {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    .menu-list.open {
+        display: flex;
+    }
+
+    .fa-bag-shopping {
+        font-size: 1.5em;
+    }
+}
+
+
+/* hero-section */
+.hero-section {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/hero-image.jpg);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hero-container {
+    /* border: 2px solid white; */
+    width: 40%;
+    height: 40vh;
+    text-align: center;
+    color: white;
+    margin: auto;
+    margin-top: 300px;
+
+}
+
+.hero-write-up h2 {
+    font-size: 3.5em;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.hero-write-up p {
+    font-size: 2em;
+    font-family: "poppins", serif;
+    margin-bottom: 30px;
+}
+
+.hero-write-up a {
+    padding: 10px 20px;
+    color: white;
+    font-size: 1.5em;
+    font-weight: 500;
+    font-family: "poppins", serif;
+    text-decoration: none;
+    border: 2px solid #F01E94;
+    border-radius: 10px;
+}
+
+.hero-write-up a:hover {
+    color: black;
+    background-color: #F01E94;
+    border: none;
+}
+
+
+/* media query */
+
+/* Tablet */
+@media (max-width: 992px) {
+    .hero-container {
+        width: 60%;
+        margin-top: 250px;
+    }
+
+    .hero-write-up h2 {
+        font-size: 3em;
+    }
+
+    .hero-write-up p {
+        font-size: 1.7em;
+    }
+}
+
+/* Phones */
+@media (max-width: 768px) {
+    .hero-container {
+        width: 80%;
+        margin-top: 200px;
+    }
+
+    .hero-write-up h2 {
+        font-size: 2.5em;
+        margin-bottom: 20px;
+    }
+
+    .hero-write-up p {
+        font-size: 1.4em;
+        margin-bottom: 20px;
+    }
+
+    .hero-write-up a {
+        font-size: 1.2em;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .hero-container {
+        width: 90%;
+        margin-top: 150px;
+    }
+
+    .hero-write-up h2 {
+        font-size: 2em;
+    }
+
+    .hero-write-up p {
+        font-size: 1.1em;
+    }
+
+    .hero-write-up a {
+        padding: 8px 16px;
+        font-size: 1em;
+    }
+}
+
+
+
+/* category section */
+.category-section {
+    background: #FCE4EC;
+    padding: 20px;
+    height: 80vh;
+}
+
+.category-section h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+
+    font-size: 2.5em;
+}
+
+/* .card-img-top {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+} */
+
+.category-container p {
+    font-family: "poppins", serif;
+    margin-bottom: 20px;
+}
+
+.category-container a {
+    font-family: "poppins", serif;
+    color: white;
+}
+
+.category-container a:hover {
+    background-color: white;
+    border: 2px solid #F01E94;
+}
+
+.category-container h5 {
+    font-family: "Playfair Display", serif;
+    font-size: 1.9em;
+    margin-bottom: 20px;
+}
+
+.category-container .btn {
+    background-color: #F01E94;
+    color: black;
+    border: none;
+    font-size: 1em;
+}
+
+.card-body {
+    background-color: black;
+    color: white;
+}
+
+.category-container .card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .category-section {
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .category-section h1 {
+        font-size: 2.2em;
+    }
+
+    .category-container h5 {
+        font-size: 1.6em;
+    }
+}
+
+/* Phones */
+@media (max-width: 768px) {
+    .category-section {
+        padding: 30px 15px;
+    }
+
+    .category-section h1 {
+        font-size: 1.9em;
+        margin-bottom: 20px;
+    }
+
+    .card-img-top {
+        height: 220px;
+    }
+
+    .category-container h5 {
+        font-size: 1.4em;
+        margin-bottom: 15px;
+    }
+
+    .category-container p {
+        margin-bottom: 15px;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .category-section h1 {
+        font-size: 1.6em;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+
+    .category-container h5 {
+        font-size: 1.25em;
+    }
+}
+
+
+/* why shop with us */
+
+.shop_with_us h2 {
+    text-align: center;
+    font-family: "playfair Display", serif;
+    margin-top: 30px;
+    font-size: 2.5em;
+    font-weight: 800;
+}
+
+.reason_to_shop {
+    /* border: 2px solid black; */
+    margin: auto;
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.reason_to_shop p {
+    font-size: 2em;
+    color: #F01E94;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .reason_to_shop {
+        width: 80%;
+    }
+
+    .reason_to_shop p {
+        font-size: 1.6em;
+    }
+}
+
+/* Phones */
+@media (max-width: 768px) {
+    .shop_with_us h2 {
+        font-size: 2em;
+    }
+
+    .reason_to_shop {
+        width: 90%;
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .reason_to_shop p {
+        font-size: 1.4em;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .shop_with_us h2 {
+        font-size: 1.7em;
+    }
+
+    .reason_to_shop p {
+        font-size: 1.2em;
+    }
+}
+
+/* footer section */
+
+.footer_section {
+    background-color: black;
+    /* height: 40vh; */
+    color: white;
+}
+
+.footer_section a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5em;
+}
+
+.footer_container {
+    /* border: 2px solid white; */
+    padding: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer_menu_list {
+    display: flex;
+    gap: 30px;
+}
+
+.footer_menu_list a:hover {
+    color: #F01E94;
+}
+
+.socials a:hover {
+    color: #F01E94;
+}
+
+.fa-brands {
+    font-size: 1.5em;
+}
+
+.fa-regular {
+    font-size: 1.5em;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .footer_container {
+        padding: 25px;
+    }
+
+    .footer_section a {
+        font-size: 1.3em;
+    }
+
+    .footer_menu_list {
+        gap: 20px;
+    }
+}
+
+/* Phones */
+@media (max-width: 768px) {
+    .footer_container {
+        flex-direction: column;
+        gap: 25px;
+        padding: 25px 15px;
+        text-align: center;
+    }
+
+    .footer_menu_list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px 25px;
+    }
+
+    .footer_section a {
+        font-size: 1.2em;
+    }
+
+    .socials {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .footer_menu_list {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .footer_section a {
+        font-size: 1.1em;
+    }
+
+    .fa-brands,
+    .fa-regular {
+        font-size: 1.3em;
+    }
+}
+
+
+/* ==========================================================
+   NEW CODE (added below your original CSS)
+   Everything above is your original code, unchanged.
+   Everything below replaces what Bootstrap was doing for you.
+   ========================================================== */
+
+/* ---- Bootstrap's hidden defaults, written out plainly ---- */
+body {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+img {
+    vertical-align: middle;
+}
+
+/* ---- Fixed navigation bar ---- */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* The nav no longer takes up space, so the hero gets top space instead.
+   If the hero text looks too high or low, change this number. */
+.hero-section {
+    padding-top: 95px;
+}
+
+/* ---- Bootstrap card, grid and button, rebuilt ---- */
+.category-container {
+    max-width: 1140px;
+    margin: 48px auto;
+    padding: 0 12px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(0, 0, 0, 0.175);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 16px;
+}
+
+.card-title {
+    font-weight: 500;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: auto;
+    align-self: flex-start;
+    padding: 6px 12px;
+    border-radius: 6px;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+/* ---- Media queries for the new code (kept at the bottom) ---- */
+
+/* Tablet: 2 cards per row */
+@media (min-width: 768px) {
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Laptop and desktop: 3 cards per row */
+@media (min-width: 992px) {
+    .category-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Phones: let the nav wrap so the opened menu drops below the logo */
+@media (max-width: 768px) {
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .hero-section {
+        padding-top: 80px;
+    }
+}
+
+
+/* 
+   STAGE 2: CATEGORY PAGES (wigs, hair accessories, wig accessories)
+   Shared by all three pages. */
+
+/* On inner pages the nav is solid black so it stays readable over the pink page */
+.inner-page nav {
+    background-image: none;
+    background-color: black;
+}
+
+/* Highlights the current link in the nav */
+.menu-list a.active {
+    color: #F01E94;
+}
+
+/* Page background + space so the fixed nav does not cover the title */
+.product-page {
+    background: #FCE4EC;
+    padding: 115px 20px 50px;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.page-title h1 {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 2.5em;
+}
+
+.page-title p {
+    font-size: 1.1em;
+}
+
+.product-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Product grid: phones start with 2 per row */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* One product card */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    color: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Image box: every image gets the SAME size, whatever its original size.
+   To show the whole picture instead of cropping, add the class
+   "fit-contain" to the product-image div (wig accessories already has it). */
+.product-image {
+    width: 100%;
+    height: 180px;
+    background-color: white;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.product-image.fit-contain img {
+    object-fit: contain;
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 12px;
+}
+
+.product-name {
+    font-family: "Playfair Display", serif;
+    font-size: 1.1em;
+    margin-bottom: 8px;
+}
+
+.product-price {
+    font-size: 1em;
+    font-weight: 600;
+    color: #F01E94;
+    margin-bottom: 12px;
+}
+
+.add-to-cart {
+    margin-top: auto;
+    padding: 8px 12px;
+    background-color: #F01E94;
+    color: black;
+    border: 2px solid #F01E94;
+    border-radius: 6px;
+    font-size: 0.9em;
+    cursor: pointer;
+}
+
+.add-to-cart:hover {
+    background-color: white;
+    color: black;
+}
+
+/* ---- Media queries for the category pages (bottom of file) ---- */
+
+/* Bigger phones and small tablets */
+@media (min-width: 576px) {
+    .product-grid {
+        gap: 20px;
+    }
+
+    .product-image {
+        height: 220px;
+    }
+
+    .product-info {
+        padding: 16px;
+    }
+
+    .product-name {
+        font-size: 1.25em;
+    }
+}
+
+/* Tablets: still 2 per row but bigger, then 3 */
+@media (min-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .product-image {
+        height: 250px;
+    }
+}
+
+/* Laptops and desktops: 4 per row = 4 neat rows of 4 */
+@media (min-width: 1100px) {
+    .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+    }
+
+    .product-image {
+        height: 280px;
+    }
+}
+
+/* Phones: smaller nav space and title */
+@media (max-width: 768px) {
+    .product-page {
+        padding-top: 100px;
+    }
+
+    .page-title h1 {
+        font-size: 1.9em;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-title h1 {
+        font-size: 1.6em;
+    }
+
+    .product-info {
+        padding: 10px;
+    }
+
+    .product-name {
+        font-size: 1em;
+    }
+}
+
+
+/* ==========================================================
+   LANDING PAGE UPDATE: welcome message, search, cart badge
+   (Added below your original CSS. Nothing above was changed.)
+   ========================================================== */
+
+/* ---- Group on the right of the nav: search + bag + hamburger ---- */
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-right: 15px;
+}
+
+/* ---- Search box (desktop): input with the icon inside it ---- */
+.search-box {
+    position: relative;
+}
+
+.search-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.95em;
+    cursor: text;
+}
+
+.search-input {
+    width: 220px;
+    padding: 9px 14px 9px 40px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 10px;
+    color: white;
+    font-size: 0.95em;
+    outline: none;
+}
+
+.search-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.search-input:focus {
+    border-color: #F01E94;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ---- Shopping bag + cart-count badge ---- */
+.cart-link {
+    position: relative;
+    display: inline-flex;
+    padding: 8px;
+}
+
+.cart-count {
+    position: absolute;
+    top: 0;
+    right: 0;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    background-color: #F01E94;
+    color: black;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    line-height: 20px;
+    text-align: center;
+}
+
+/* ---- Welcome message: sits just above the hero text without pushing it down ---- */
+.hero-container {
+    position: relative;
+}
+
+.welcome-message {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    width: 100%;
+    margin: 0 0 15px 0;
+    font-size: 1.1em;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.welcome-name {
+    color: #F01E94;
+    font-weight: 600;
+}
+
+/* ---- Media queries for this update (bottom of file) ---- */
+
+/* Laptops: make the nav a little tighter so the search fits */
+@media (max-width: 1200px) {
+    .logo-container a {
+        font-size: 1.6em;
+    }
+
+    .menu-list {
+        gap: 30px;
+    }
+
+    .menu-list a {
+        font-size: 1.3em;
+    }
+
+    .search-input {
+        width: 170px;
+    }
+}
+
+/* Tablets and below: search turns into an icon; tapping it shows the input */
+@media (max-width: 992px) {
+    .logo-container a {
+        font-size: 1.5em;
+    }
+
+    .menu-list {
+        gap: 25px;
+    }
+
+    .menu-list a {
+        font-size: 1.2em;
+    }
+
+    .nav-icons {
+        gap: 5px;
+    }
+
+    .search-box {
+        position: static;
+    }
+
+    .search-icon {
+        position: static;
+        transform: none;
+        display: block;
+        padding: 10px;
+        color: white;
+        font-size: 1.4em;
+        cursor: pointer;
+    }
+
+    .search-icon:hover {
+        color: #F01E94;
+    }
+
+    /* The input drops down under the nav bar. It is hidden (not removed)
+       so tapping the icon can still focus it. */
+    .search-input {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 14px 16px;
+        background-color: rgba(0, 0, 0, 0.9);
+        border: none;
+        border-bottom: 2px solid #F01E94;
+        border-radius: 0;
+        font-size: 1rem;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .search-input:focus {
+        background-color: rgba(0, 0, 0, 0.95);
+    }
+
+    .search-box:focus-within .search-input {
+        opacity: 1;
+        pointer-events: auto;
+    }
+}
+
+/* Phones: keep the shopping bag visible and put icons next to the logo */
+@media (max-width: 768px) {
+    .nav-icons {
+        order: 1;
+    }
+
+    .menu-list {
+        order: 2;
+    }
+
+    .cart-link .fa-bag-shopping {
+        display: inline-block;
+        font-size: 1.5em;
+    }
+
+    .menu-toggle {
+        padding: 10px;
+    }
+
+    /* Dark panel behind the opened menu so the links stay readable over the hero */
+    .menu-list {
+        background-color: rgba(0, 0, 0, 0.9);
+    }
+
+    .welcome-message {
+        font-size: 1em;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .nav-icons {
+        padding-right: 8px;
+    }
+
+    .welcome-message {
+        font-size: 0.95em;
+    }
+}
+
+
+/* ==========================================================
+   RESPONSIVE FIXES (found while testing different screen sizes)
+   ========================================================== */
+
+/* Hero: it used to be exactly the height of the screen, so on short screens
+   (small laptops, phones turned sideways) the text spilled out of the bottom.
+   Now it is AT LEAST the screen height and grows if the text needs more room. */
+.hero-section {
+    height: auto;
+    min-height: 100vh;
+}
+
+.hero-container {
+    height: auto;
+    padding-bottom: 50px;
+}
+
+/* Category section: same idea. It was fixed at 80% of the screen height, so the
+   "Why Shop With Us" part could spill into the footer on desktop screens. */
+.category-section {
+    height: auto;
+    min-height: 80vh;
+}
+
+/* Short screens (small laptops, phones turned sideways): less empty space above the hero text */
+@media (max-height: 700px) and (min-width: 481px) {
+    .hero-container {
+        margin-top: 180px;
+    }
+}
+
+/* Category pages on tablets/phones: the title was sitting too close under the fixed navbar */
+@media (max-width: 768px) {
+    .product-page {
+        padding-top: 120px;
+    }
+}
+
+
+.logout-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.logout-modal {
+    background: black;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.logout-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.logout-buttons button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#yesLogout {
+    background-color: red;
+    color: white;
+}
+
+#noStay {
+    background-color: green;
+    color: black;
+}

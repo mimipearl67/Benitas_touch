@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign Up | Benita's Touch</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="../othercsspages/authentication.css">
+</head>
+
+<body class="inner-page">
+    <nav class="auth-nav">
+        <div class="logo-container">
+            <a href="../index.html">
+                <img src="../images/benita's logo.png" alt="Benita's Touch logo" width="100">
+                <p>Benita's Touch</p>
+            </a>
+        </div>
+
+        <a href="./login.html" class="nav-auth-btn">Login</a>
+    </nav>
+
+
+    <main class="simple-page auth-page">
+        <div class="auth-card">
+            <h1>Create Account</h1>
+            <p class="auth-subtitle">Join Benita's Touch and discover your perfect look.</p>
+
+            <div id="errorDisplay"></div>
+
+            <form action="#">
+
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" name="full-name" placeholder="Enter your full name"
+                        autocomplete="name" onkeyup="checkName()">
+                    <p style="color: red;" id="nameError"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address"
+                        autocomplete="email" onkeyup="checkEmail()">
+                    <p style="color: red;" id="emailError"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Create a password"
+                        autocomplete="new-password" onkeyup="checkPassword()">
+                    <div id="passwordError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" name="confirm-password"
+                        placeholder="Confirm your password" autocomplete="new-password"
+                        onkeyup="checkConfirmPassword()">
+
+                    <div id="confirmPasswordError"></div>
+                </div>
+
+                <button type="button" class="auth-btn" onclick="signUp()">Sign Up</button>
+            </form>
+
+            <p class="auth-switch">Already have an account? <a href="./login.html">Login</a></p>
+        </div>
+    </main>
+
+
+    <footer class="footer_section">
+        <div class="footer_container">
+
+            <div class="footer_logo-container">
+                <a href="../index.html">
+                    <img src="../images/benita's logo.png" alt="Benita's Touch logo" width="150">
+                </a>
+            </div>
+
+            <!-- <ul class="footer_menu_list">
+                <li><a href="../index.html#categories">Shop</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul> -->
+
+            <div class="socials">
+                <a href="https://www.tiktok.com/@benitas_touch/"><i class="fa-brands fa-tiktok"></i></a>
+
+                <a href="https://wa.me/2348093641769"><i class="fa-brands fa-whatsapp"></i></a>
+
+                <a href="https://www.instagram.com/benita's_touch/"><i class="fa-brands fa-instagram"></i></a>
+
+                <a href="mailto:benicute2020@gmail.com"><i class="fa-regular fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Loading Overlay -->
+    <div class="loader-overlay" id="loaderOverlay">
+        <div class="loader"></div>
+        <p>Please wait...</p>
+    </div>
+
+
+    <script src="../otherJspages/authentication.js"></script>
+</body>
+
+</html>
